@@ -1,0 +1,17 @@
+name: QuestForge
+version: '1.0.0'
+main: tech.mby.questforge.QuestForge
+api-version: '1.21.8'
+folia-supported: true
+author: MBY-Tech
+description: "Daily mining contracts with a progress inventory"
+commands:
+  questforge:
+    description: "Daily mining contracts with a progress inventory"
+    usage: "/questforge [status|claim|menu]"
+    permission: questforge.use
+permissions:
+  questforge.use:
+    default: true
+  questforge.admin:
+    default: op
